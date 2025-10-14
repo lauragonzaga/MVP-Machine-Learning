@@ -5,7 +5,8 @@ Trabalho realizado para a sprint de Machine Learning & Analytics do curso de pó
 Você pode conferir o notebook [clicando aqui](https://github.com/lauragonzaga/MVP-Spotify-Hits-ML/blob/main/MVP_Spotify_Hits.ipynb).
 
 ## Descrição do projeto
-Este projeto tem como objetivo estimar a probabilidade de uma música se tornar um **hit** no Spotify (popularidade ≥ 70).  
+Este projeto tem como objetivo estimar a probabilidade de uma música se tornar um **hit** no Spotify (popularidade ≥ 70).
+O problema é de aprendizado supervisionado, pois existe uma variável-alvo conhecida (is_hit) que queremos prever a partir de atributos musicais e de contexto.
 A proposta é apoiar decisões em áreas como **marketing** e **curadoria de playlists**, ajudando a priorizar faixas para promoção.  
 
 Utilizamento o conjunto de dados [Spotify Music Dataset](https://www.kaggle.com/datasets/solomonameh/spotify-music-dataset) — disponível no Kaggle — que reúne atributos musicais já extraídos pela API da plataforma.
